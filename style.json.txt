@@ -1,0 +1,29 @@
+{
+  "version": 8,
+  "name": "my-image-basemap",
+  "sources": {
+    "my-img": {
+      "type": "image",
+      "url": "https://github.com/liuxuanqi805-ux/Kepler-.git",
+      "coordinates": [
+        [114.424798,30.389622],
+        [114.432948,30.389622],
+        [114.432948,30.385372],
+        [114.424798,30.385372]
+      ]
+    }
+  },
+  "layers": [
+    {
+      "id": "bg",
+      "type": "background",
+      "paint": {"background-color": "#ffffff"}
+    },
+    {
+      "id": "my-img-layer",
+      "type": "raster",
+      "source": "my-img",
+      "paint": {"raster-opacity": 1}
+    }
+  ]
+}
